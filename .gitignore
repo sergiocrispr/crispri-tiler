@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+*.fa
+*.fa.fai
+*.fasta
+*.fasta.fai
+*.bam
+*.bai
+*.tsv
+*.bed
+.DS_Store
